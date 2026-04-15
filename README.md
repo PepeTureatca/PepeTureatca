@@ -1,16 +1,82 @@
-## Hi there 👋
+# 👋 Hey, I'm Pepe  
 
-<!--
-**PepeTureatca/PepeTureatca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Front-End / Fullstack Developer  
 
-Here are some ideas to get you started:
+I build clean, modern and functional web applications.  
+Focused on improving every day and turning ideas into real projects.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me  
+
+- 📍 Valencia, Spain  
+- 💻 Junior Developer  
+- 🧠 Always learning and improving  
+- ⚡ I enjoy building things that are both useful and well-designed  
+- 🛠 Constantly working on new projects  
+
+---
+
+## 🛠 Tech Stack  
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-000000?style=for-the-badge&logo=astro&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
+
+**Also working with:**  
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![APIs](https://img.shields.io/badge/APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge&logo=scrumalliance&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile-FF6F00?style=for-the-badge&logo=agile&logoColor=white)
+
+---
+
+## 🔭 Currently  
+
+- Improving my development skills  
+- Building personal projects  
+- Exploring new technologies  
+
+---
+
+## 🌐 Connect with me  
+
+- 💼 LinkedIn: https://www.linkedin.com/in/alexandru-pepe-tureatca-797620362  
+- 📫 Email: alexandrupepetureatca@gmail.com 
+
+---
+
+## ⚙️ GitHub Analytics  
+
+```txt
+Consistency > Motivation
+```
+
+---
+
+## 🧠 About my work  
+
+Junior developer based in Valencia.  
+Focused on building clean, modern and user-friendly interfaces.  
+Always learning and improving with every project.  
+
+---
+
+## 🌀 Philosophy  
+
+```js
+while (!success) {
+  tryAgain();
+}
+```
+
+---
+
+> *Build. Break. Learn. Repeat.*
